@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+
+<head>
+    <title>Personal Information Form</title>
+</head>
+<body>
+
+    <h1>Personal Infromation Form</h1>
+    <p>Demo form only. Use imaginary values; data is never submitted.</p>
+
+    <form onsubmit="return false;" autocomplete="off">
+
+        <fieldset>
+            <legend>Biographical Information</legend>
+
+            <label for="fname">First Name:</label><br>
+            <input type="text" id="fname" name="firstname" required><br><br>
+
+            <label for="lname">Last Name:</label><br>
+            <input type="text" id="lname" name="lastname" required><br><br>
+
+            <label for="fathername">Father's Name:</label><br>
+            <input type="text" id="fathername" name="fathername"><br><br>
+
+            <label for="dob">Date of Birth:</label><br>
+            <input type="date" id="dob" name="dob"><br><br>
+
+            <label>Gender:</label><br>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label><br>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label><br>
+            <input type="radio" id="other" name="gender" value="other">
+            <label for="other">Prefer not to say</label><br><br>
+
+            <label for="marital_status">Marital Status:</label><br>
+            <select id="marital_status" name="marital_status">
+                <option value="single">Single</option>
+                <option value="married">Married</option>
+                <option value="divorced">Divorced</option>
+                <option value="widowed">Widowed</option>
+            </select><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Account Details</legend>
+
+            <label for="email">Email Address:</label><br>
+            <input type="email" id="email" name="email" placeholder="example@mail.com" required><br><br>
+
+            
+            
+            <label for="website">Personal Website / Portfolio URL:</label><br>
+            <input type="url" id="website" name="website"><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Citizenship Status</legend>
+
+            <p>Please select your nationality status:</p>
+            <input type="radio" id="uni" name="nationality_type" value="single">
+            <label for="uni">Single Nationality (Uni-national)</label><br>
+            
+            <input type="radio" id="dual" name="nationality_type" value="dual">
+            <label for="dual">Dual Nationality</label><br>
+            
+            <input type="radio" id="multi" name="nationality_type" value="multi">
+            <label for="multi">Multi-National (3+ citizenships)</label><br><br>
+
+            
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Contact Information</legend>
+
+            <label for="phone">Phone Number:</label><br>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"><br>
+
+            <label for="address">Street Address:</label><br>
+            <textarea id="address" name="address" rows="3" cols="30"></textarea><br><br>
+
+            <label for="country">Country:</label><br>
+            <select id="country" name="country">
+                <option value="" disabled selected>Select your country</option>
+                <option value="usa">United States</option>
+                <option value="uk">United Kingdom</option>
+                <option value="ca">Canada</option>
+                <option value="pk">Pakistan</option>
+                <option value="in">India</option>
+                </select><br><br>
+
+            <label for="city">City:</label><br>
+            <input type="text" id="city" name="city" list="cities">
+            <datalist id="cities">
+                <option value="New York">
+                <option value="London">
+                <option value="Toronto">
+                <option value="Karachi">
+                <option value="Mumbai">
+            </datalist><br><br>
+            
+            <label for="zip">Zip/Postal Code:</label><br>
+            <input type="text" id="zip" name="zip" inputmode="numeric"><br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Education & Skills</legend>
+
+            <label for="education_level">Highest Level of Education:</label><br>
+            <select id="education_level" name="education_level">
+                <optgroup label="Schooling">
+                    <option value="highschool">High School / GED</option>
+                </optgroup>
+                <optgroup label="Undergraduate">
+                    <option value="associate">Associate Degree</option>
+                    <option value="bachelor">Bachelor's Degree</option>
+                </optgroup>
+                <optgroup label="Graduate">
+                    <option value="master">Master's Degree</option>
+                    <option value="doctorate">Doctorate (PhD)</option>
+                </optgroup>
+            </select><br><br>
+
+            <label for="gpa">GPA / Percentage:</label><br>
+            <input type="number" id="gpa" name="gpa" step="0.01" min="0" max="4.0"><br><br>
+
+            
+
+            <p>Select your areas of study/interest (Check all that apply):</p>
+            <input type="checkbox" id="cs" name="study_field" value="computer_science">
+            <label for="cs">Computer Science</label><br>
+            
+            <input type="checkbox" id="bus" name="study_field" value="business">
+            <label for="bus">Business/Finance</label><br>
+            
+            <input type="checkbox" id="eng" name="study_field" value="engineering">
+            <label for="eng">Engineering</label><br>
+            
+            <input type="checkbox" id="arts" name="study_field" value="arts">
+            <label for="arts">Arts & Humanities</label><br><br>
+            
+            <label for="experience">Years of Experience (0 to 20+):</label><br>
+            0 <input type="range" id="experience" name="experience" min="0" max="20"> 20+<br><br>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Additional Information</legend>
+
+            <label for="color">Favorite Color (for profile theme):</label><br>
+            <input type="color" id="color" name="favcolor"><br><br>
+
+            <label for="contact_time">Preferred Time to Contact:</label><br>
+            <input type="time" id="contact_time" name="contact_time"><br><br>
+
+            <label for="comments">Additional Comments / Bio:</label><br>
+            <textarea id="comments" name="comments" rows="5" cols="40" placeholder="Tell us more about yourself..."></textarea><br><br>
+
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the Terms and Conditions and Privacy Policy</label><br><br>
+            
+            <input type="checkbox" id="newsletter" name="newsletter" checked>
+            <label for="newsletter">Subscribe to our newsletter</label><br><br>
+        </fieldset>
+
+        <br>
+
+        <input type="button" value="Submit Information">
+        <input type="reset" value="Clear Form">
+
+    </form>
+
+</body>
+</html>
