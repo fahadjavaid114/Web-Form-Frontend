@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta charset="utf-8">
     <title>Personal Information Form</title>
-</head>
+<style>body{font:1rem/1.5 system-ui,sans-serif;max-width:52rem;margin:auto;padding:1rem}fieldset{padding:1rem;border:1px solid #b6c3d1;border-radius:8px}input,select,textarea{max-width:100%}input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid #1857a7}input[type=button],input[type=reset]{padding:.6rem}</style></head>
 <body>
 
-    <h1>Personal Infromation Form</h1>
+    <h1>Personal Information Form</h1>
     <p>Demo form only. Use imaginary values; data is never submitted.</p>
 
     <form onsubmit="return false;" autocomplete="off">
@@ -169,15 +169,15 @@
             <textarea id="comments" name="comments" rows="5" cols="40" placeholder="Tell us more about yourself..."></textarea><br><br>
 
             <input type="checkbox" id="terms" name="terms" required>
-            <label for="terms">I agree to the Terms and Conditions and Privacy Policy</label><br><br>
+            <label for="terms">Example consent checkbox (no agreement is recorded)</label><br><br>
             
-            <input type="checkbox" id="newsletter" name="newsletter" checked>
-            <label for="newsletter">Subscribe to our newsletter</label><br><br>
+            <input type="checkbox" id="newsletter" name="newsletter">
+            <label for="newsletter">Example preference checkbox (no subscription)</label><br><br>
         </fieldset>
 
         <br>
 
-        <input type="button" value="Submit Information">
+        <input type="button" value="Preview only (not submitted)" disabled>
         <input type="reset" value="Clear Form">
 
     </form>
