@@ -12,3 +12,7 @@ page.feed(source)
 assert set(page.links)<=page.ids, set(page.links)-page.ids
 assert not re.search(r'\b\d{2}[A-Z]-?\d{4}\b', source) and 'C:\\Users' not in source
 print('Static link and privacy checks passed.')
+
+assert 'method="dialog"' in source and 'onsubmit="return false;"' in source
+assert 'type="password"' not in source and 'type="file"' not in source
+print('Non-submitting demo form checks passed.')
