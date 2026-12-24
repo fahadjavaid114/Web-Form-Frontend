@@ -1,10 +1,17 @@
 # Web Form Frontend
 
+**Live demo:** [https://fahadjavaid114.github.io/Web-Form-Frontend/](https://fahadjavaid114.github.io/Web-Form-Frontend/)
+
 Fahad Javaid originally created this project as a Web Technologies course exercise. A multi-section HTML form demo showing common inputs, validation constraints and fieldsets.
 
-**Live demo:** [Open on GitHub Pages](https://fahadjavaid114.github.io/Web-Form-Frontend/)
+## Local run setup
 
-## Run locally
+Clone the repository (or download its ZIP and open the extracted folder):
+
+```sh
+git clone https://github.com/fahadjavaid114/Web-Form-Frontend.git
+cd Web-Form-Frontend
+```
 
 Open `index.html` in a modern browser. No build step is needed for local use.
 
